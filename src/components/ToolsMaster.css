@@ -1,0 +1,125 @@
+.tools {
+    background: #101010;
+    color: white;
+    padding: 120px 7%;
+}
+
+/* Heading */
+
+.tools-heading {
+    margin-bottom: 65px;
+}
+
+.tools-heading>p:first-child {
+    color: #888;
+    font-size: 12px;
+    letter-spacing: 5px;
+    margin-bottom: 15px;
+}
+
+.tools-heading h2 {
+    font-size: clamp(45px, 7vw, 85px);
+    font-weight: 900;
+    letter-spacing: -3px;
+}
+
+.tools-heading h2 span {
+    color: #777;
+}
+
+.tools-subtitle {
+    color: #888;
+    margin-top: 20px;
+    font-size: 15px;
+}
+
+/* Tools grid */
+
+.tools-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 18px;
+}
+
+/* Individual cards */
+
+.tool-card {
+    min-height: 230px;
+    padding: 25px;
+    background: #171717;
+    border: 1px solid #292929;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    transition: 0.3s ease;
+}
+
+.tool-card:hover {
+    border-color: #888;
+    transform: translateY(-7px);
+    background: #1d1d1d;
+}
+
+/* Card top */
+
+.tool-top {
+    display: flex;
+    justify-content: space-between;
+    color: #777;
+    font-size: 12px;
+}
+
+.tool-arrow {
+    font-size: 18px;
+    transition: 0.3s;
+}
+
+.tool-card:hover .tool-arrow {
+    color: white;
+    transform: translate(3px, -3px);
+}
+
+/* Icons */
+
+.tool-icon {
+    font-size: 42px;
+    color: #ddd;
+    margin: 20px 0;
+    transition: 0.3s;
+}
+
+.tool-card:hover .tool-icon {
+    color: white;
+    transform: scale(1.1);
+}
+
+/* Tool information */
+
+.tool-info h3 {
+    font-size: 19px;
+    margin-bottom: 8px;
+}
+
+.tool-info p {
+    color: #777;
+    font-size: 10px;
+    letter-spacing: 2px;
+}
+
+/* Responsive */
+
+@media (max-width: 900px) {
+    .tools-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 550px) {
+    .tools-container {
+        grid-template-columns: 1fr;
+    }
+
+    .tool-card {
+        min-height: 190px;
+    }
+}
