@@ -1,6 +1,6 @@
 import "./About.css";
 import portfoliopic from "../assets/portfoliopic.png";
-import Resume from "../Resume/Resume4.pdf";
+import Resume from "../Resume/Resume5.pdf";
 
 function About() {
   return (
