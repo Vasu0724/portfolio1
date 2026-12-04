@@ -1,6 +1,6 @@
 import { useState } from "react";
 import "./Home.css";
-import Resume from "../Resume/Resume4.pdf";
+import Resume from "../Resume/Resume5.pdf";
 
 function Home() {
   const [menuOpen, setMenuOpen] = useState(false);
